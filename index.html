@@ -1,1558 +1,725 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0FBLJVHBBN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0FBLJVHBBN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-0FBLJVHBBN');
-</script>
+    gtag('config', 'G-0FBLJVHBBN');
+  </script>
+
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brayden Ross</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brayden Ross | Senior Data Analyst</title>
+  <meta name="description" content="Brayden Ross is a Senior Data Analyst in Salt Lake City, working remotely. 7+ years across analytics, BI, data engineering, and machine learning. Currently runs data quality for all 32 NFL clubs.">
+  <link rel="canonical" href="https://bdross97.github.io/">
+  <meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bdross97.github.io/">
+  <meta property="og:title" content="Brayden Ross | Senior Data Analyst">
+  <meta property="og:description" content="I build data people can trust. Pipelines, data quality, and executive reporting. Currently standardizing data from all 32 NFL clubs.">
+  <meta property="og:image" content="https://bdross97.github.io/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Brayden Ross, Senior Data Analyst. I build data people can trust.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Brayden Ross | Senior Data Analyst">
+  <meta name="twitter:description" content="I build data people can trust. Pipelines, data quality, and executive reporting. Currently standardizing data from all 32 NFL clubs.">
+  <meta name="twitter:image" content="https://bdross97.github.io/assets/images/og-image.png">
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/images/logo.ico" sizes="any">
 
-  <!--
-    - google font link
-  -->
+  <!-- Theme: apply before paint to avoid a flash -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Brayden Ross",
+    "jobTitle": "Senior Data Analyst",
+    "url": "https://bdross97.github.io/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Salt Lake City", "addressRegion": "UT", "addressCountry": "US" },
+    "alumniOf": ["Southern Utah University", "Utah State University"],
+    "sameAs": ["https://www.linkedin.com/in/bdross97", "https://github.com/bdross97"]
+  }
+  </script>
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <main>
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M9.6 5C6 6.4 3.5 9.6 3.5 13.6V19h6.2v-6.2H6.6c0-2.6 1.5-4.6 3.9-5.6zm10 0c-3.6 1.4-6.1 4.6-6.1 8.6V19h6.2v-6.2h-3.1c0-2.6 1.5-4.6 3.9-5.6z"/></symbol>
+  </svg>
 
-    <!--
-      - #SIDEBAR
-    -->
+  <!-- HEADER -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Brayden Ross, back to top">
+        <span class="brand-mark" aria-hidden="true">BR</span>
+        <span class="brand-name">Brayden Ross</span>
+      </a>
 
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/b4c4964c31ff04eb-sticker.png" alt="Brayden Ross" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Brayden Ross">Brayden Ross</h1>
-
-          <p class="title">Data Alchemist</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contact Info</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+          <span class="sr-only">Menu</span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
         </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:brayden.d.ross@gmail.com" class="contact-link">brayden.d.ross@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+18019891260" class="contact-link">+1 (801) 989-1260</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Contact Hours</p>
-
-              <time datetime="01/01/2020">Monday - Friday 9a.m. - 5p.m. MST</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Salt Lake City, Utah, USA</address>
-            </div>
-
-          </li>
-
+        <ul class="nav-menu" id="nav-menu" data-nav-menu>
+          <li><a href="#about" data-nav-link>About</a></li>
+          <li><a href="#work" data-nav-link>Work</a></li>
+          <li><a href="#experience" data-nav-link>Experience</a></li>
+          <li><a href="#skills" data-nav-link>Skills</a></li>
+          <li><a href="#testimonials" data-nav-link>Testimonials</a></li>
+          <li><a href="#contact" data-nav-link>Contact</a></li>
         </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/bdross97" class="social-link" target="_blank">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/bdross97" class="social-link" target="_blank">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Technical Expertise</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
       </nav>
 
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode">
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </header>
 
+  <main id="main">
 
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="container hero-grid">
 
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm Brayden Ross, a Senior Data Analyst with 7+ years of experience turning complex data systems into real business outcomes. I specialize in enterprise data pipelines, KYB and compliance data products, machine learning in production, and executive-level analytics strategy. I've worked across financial services, edtech, and higher education, and I've built systems that Fortune 500 companies trust at scale.
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Salt Lake City, Utah (Remote)
           </p>
-          <p>
-            At Markaaz, I rearchitected an entire client data delivery platform from scratch, converting ad hoc scripts into a production system of 15+ Snowflake stored procedures backed by GitLab CI/CD, cutting per-study delivery time by 5-6 business days. That system processes up to 200,000 business records per study against a 200M+ record global database, with automated QC gates and S3-backed stage-to-prod promotion. I personally delivered 200+ enterprise data studies for clients including Visa, PayPal, Chase, Walmart, LexisNexis, Verisk, ZoomInfo, and HubSpot.
+          <h1 class="hero-name" id="hero-name">Brayden Ross</h1>
+          <p class="hero-title">Senior Data Analyst</p>
+          <p class="hero-tagline">I build data people can trust.</p>
+          <p class="hero-lede">
+            Pipelines, data quality, and executive reporting for the teams that make decisions on them.
+            Right now that means keeping data from all 32 NFL clubs clean and consistent.
           </p>
-          <p>
-            At Pluralsight, I owned the company's largest internal cash outflow, Author Compensation, and recovered up to $250,000 through data-driven offer optimization tied to external skill market demand. I built and maintained ML algorithms in production on AWS using Docker and managed a large-scale GitHub codebase across multiple release cycles.
-          </p>
-          <p>
-            At 1-800 Contacts, I spearheaded company-wide Tableau adoption from the ground up, training 30+ analysts and stakeholders, building the technical framework, and establishing content standards used across the organization. I also proposed and led development of a company-wide data science strategy that I presented directly to C-level executives, and I built a 1,000+ page Confluence knowledge base that became the single source of truth for the analytics team.
-          </p>
-          <p>
-            I hold a B.S. in Finance and a B.S. in Economics from Southern Utah University (Presidential Scholarship, 3.85 GPA) and am completing my M.S. in Data Analytics at Utah State University. I code daily in SQL, Python, and R, deploy on Snowflake and AWS, and communicate results in a way that lands with technical teams and executives alike.
-          </p>
-        </section>
 
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="./assets/Files/Brayden%20Ross%20Resume.pdf" download="Brayden Ross Resume.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              Download Resume
+            </a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
 
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/bar-chart-outline.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Enterprise Data Pipelines</h4>
-
-                <p class="service-item-text">
-                  Architecting production-grade ingestion-to-delivery pipelines in Snowflake with automated QC gates, CI/CD, and S3-backed stage-to-prod promotion, processing hundreds of thousands of records per run.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/pie-chart-outline.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Analytics & Visualization</h4>
-
-                <p class="service-item-text">
-                  Building executive-level Tableau and Power BI dashboards that drive decisions on cost savings, operational efficiency, and growth strategy, with a track record of company-wide BI adoption.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/business-outline.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">B2B Data Products & KYB</h4>
-
-                <p class="service-item-text">
-                  Delivering 200+ enterprise data studies to Fortune 500 clients (Visa, PayPal, Chase, Walmart), with structured KYB pipelines supporting beneficial ownership checks and regulatory due diligence.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/cloud-circle-outline.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Machine Learning & Strategy</h4>
-
-                <p class="service-item-text">
-                  Developing and deploying ML models in production using Python, AWS, and Docker including Random Forests, SVMs, and clustering, and presenting analytical strategy directly to C-level stakeholders.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/va.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Valerie Assogna</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    I highly recommend Brayden Ross for any role requiring a skilled data analyst. With an impressive command of R, Tableau, and SQL, he possesses a versatile toolkit for tackling complex data analysis challenges. Beyond his technical proficiency, what sets him apart from others is his exceptional interpersonal skills. He is easy to work with and helps to foster a collaborative and supportive work environment. Additionally, his resourcefulness and ability to provide deep insights on projects has consistently led to innovative solutions and meaningful advancements. His unique blend of technical expertise and soft skills make him a valuable asset to any team.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/bg.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Brad George</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Brayden is an outstanding analyst, colleague, and individual. His expertise in analytics and data science significantly contributed to our team's success, particularly through his proficiency in developing sophisticated machine learning models and creating impactful data visualizations. Brayden is not only methodical and organized, always ensuring his work is thoroughly documented and communicated, but he is also remarkably dependable, consistently going above and beyond, especially under tight deadlines.
-
-Additionally, Brayden's ability to quickly pick up new technologies and lead initiatives, such as automating processes using our team's evolving tech stack, is exceptional. His dedication and quick learning capabilities are matched by his skill in effectively presenting complex information to both peers and senior management. Overall, his hard work, versatility, and collaborative spirit makes him a great leader and team member.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/jw.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>John Williams</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-I just want to give a big thumbs up to anyone that is thinking of hiring Brayden. When I worked with him I was continually amazed at his energy and commitment to delivering great products. We were new to both Tableau and Databricks in our organization and Brayden was more proficient on these platforms than most of our internal users. 
-
-I could go on for a while about Brayden, but a few of his qualities that jump out are that he is incredibly proficient and producing documentation and cares greatly about implementing good standards and processes. He is skilled across the entire data analysis process from data ingestion, cleansing and transforming all the way to presentation and ML processes. When it comes to data he can be trusted.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+          <dl class="hero-stats">
+            <div class="stat">
+              <dt>NFL clubs onboarded</dt>
+              <dd>32</dd>
             </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Valerie Assogna</h4>
-
-              <time datetime="2024-03-10">March 2024</time>
-
-              <div data-modal-text>
-                <p>
-                  I highly recommend Brayden Ross for any role requiring a skilled data analyst. With an impressive command of R, Tableau, and SQL, he possesses a versatile toolkit for tackling complex data analysis challenges. Beyond his technical proficiency, what sets him apart from others is his exceptional interpersonal skills. He is easy to work with and helps to foster a collaborative and supportive work environment. Additionally, his resourcefulness and ability to provide deep insights on projects has consistently led to innovative solutions and meaningful advancements. His unique blend of technical expertise and soft skills make him a valuable asset to any team.
-                </p>
-              </div>
-
+            <div class="stat">
+              <dt>Tables monitored</dt>
+              <dd>2,500</dd>
             </div>
-
-          </section>
-
+            <div class="stat">
+              <dt>Recovered through optimization</dt>
+              <dd>$250K</dd>
+            </div>
+          </dl>
         </div>
 
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Tech Stack</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-                  <img src="./assets/images/sql-database-generic.svg" alt="client logo">
-              </a>
-          </li>          
-          
-
-            <li class="clients-item">
-
-                <img src="./assets/images/rstudio.svg" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/python.svg" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/aws_icon_146074.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/docker.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/tableau-software.svg" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/Power-BI-Logo-PNG_001.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/snowflake.svg" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/4998052.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/kisspng-jira-technology-roadmap-computer-software-workflow-5b0a203b1b6d42.4383040015273902671124.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-
-                <img src="./assets/images/confluence.svg" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-                <img src="./assets/images/Microsoft_365_(2022).svg.png" alt="client logo">
-              </a>
-            </li>
-          </ul>
-
-        </section>
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Work History</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="https://www.markaaz.com" target="_blank">
-                <img src="./assets/images/markaaz-logo.svg" alt="Markaaz">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.1800contacts.com" target="_blank">
-                  <img src="./assets/images/1 800 Contacts.png" alt="client logo">
-              </a>
-          </li>          
-          
-
-            <li class="clients-item">
-              <a href="https://www.pluralsight.com" target="_blank">
-                <img src="./assets/images/pluralsight-logo-white.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.usu.edu/evp/analytics/" target="_blank">
-                <img src="./assets/images/879.svg" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.suu.edu/cti/" target="_blank">
-                <img src="./assets/images/southern-utah-thunderbirds-logo-black-and-white.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://advisor.morganstanley.com/the-willhite-ross-group" target="_blank">
-                <img src="./assets/images/MS.D.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://marketdial.com/?nab=1" target="_blank">
-                <img src="./assets/images/marketdial_logo.svg" alt="client logo">
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
+        <!-- Decorative data quality panel -->
+        <div class="hero-panel" aria-hidden="true">
+          <div class="panel-head">
+            <span class="panel-dots"><i></i><i></i><i></i></span>
+            <span class="panel-file">data_quality.monitor</span>
           </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Senior Data Analyst, Markaaz</h4>
-
-              <span>Jun 2024 - May 2026</span>
-
-              <p class="timeline-text">
-                Rearchitected the client data study pipeline from ad hoc scripts into a production system of 15+ Snowflake stored procedures with GitLab CI/CD, cutting per-study delivery time by 5-6 business days. Engineered a four-layer ingestion-to-delivery pipeline processing up to 200,000 business records per study against a 200M+ record global database. Delivered 200+ enterprise studies for clients including Visa, PayPal, Chase, Walmart, LexisNexis, Verisk, ZoomInfo, and HubSpot. Built KYB output pipelines surfacing officer and shareholder data from API responses to support beneficial ownership checks and regulatory due diligence for financial services clients.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Senior Data Analyst, 1-800 Contacts</h4>
-
-              <span>Jan 2023 - Jun 2024</span>
-
-              <p class="timeline-text">
-                Spearheaded company-wide Tableau adoption, developing the technical framework, training 30+ analysts and stakeholders, and establishing content standards and release processes. Built and maintained executive-level dashboards driving decisions around cost savings, operational efficiency, and marketing strategy. Proposed and led a company-wide data science strategy, presenting ML and analytics value cases directly to C-level executives. Created a 1,000+ page Confluence knowledge base covering data processes, analytical frameworks, and team onboarding documentation.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Senior Data Analyst, Pluralsight</h4>
-
-              <span>Jun 2021 - Dec 2022</span>
-
-              <p class="timeline-text">
-                Owned strategy and production workflow for Author Compensation (the company's largest internal cash outflow), recovering up to $250K through data-driven offer optimization aligned to external skill market demand. Developed and maintained machine learning algorithms in production using AWS and Docker, managing a large-scale GitHub codebase through feature releases, version control, and ongoing debugging. Presented model performance and analytical insights to large cross-functional stakeholder groups.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Video Content Author, Pluralsight</h4>
-
-              <span>May 2022 - Sep 2023</span>
-
-              <p class="timeline-text">
-                Produced professional instructional video content in Data Analytics and Visualization, managing the full production process from scripting and recording through editing and publication. Designed learning roadmaps to help practitioners build practical analytical and technical skills.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Data Scientist, Utah State University</h4>
-
-              <span>Jan 2020 - Jun 2021</span>
-
-              <p class="timeline-text">
-                Led analytics initiatives for the Center for Student Analytics, partnering with advisors and faculty to surface data-driven program insights. Applied clustering, classification, and A/B testing to optimize advising programs and track outcomes.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
+          <ul class="panel-checks">
+            <li style="--d:0"><span class="chk-name">freshness</span><span class="chk-status"><svg class="icon"><use href="#i-check"/></svg>pass</span></li>
+            <li style="--d:1"><span class="chk-name">volume</span><span class="chk-status"><svg class="icon"><use href="#i-check"/></svg>pass</span></li>
+            <li style="--d:2"><span class="chk-name">schema_changes</span><span class="chk-status"><svg class="icon"><use href="#i-check"/></svg>pass</span></li>
+            <li style="--d:3"><span class="chk-name">qc_gates</span><span class="chk-status"><svg class="icon"><use href="#i-check"/></svg>pass</span></li>
+            <li style="--d:4"><span class="chk-name">match_accuracy</span><span class="chk-status"><svg class="icon"><use href="#i-check"/></svg>validated</span></li>
+          </ul>
+          <div class="panel-foot">
+            <div><span class="pf-num">2,500</span><span class="pf-label">tables</span></div>
+            <div><span class="pf-num">32</span><span class="pf-label">clubs</span></div>
+            <div><span class="pf-num">5</span><span class="pf-label">core feeds</span></div>
           </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">M.S., Data Analytics (in progress), Utah State University</h4>
-
-              <span>Aug 2020 - Present</span>
-
-              <p class="timeline-text">
-                Master of Science candidate in Data Analytics. Cumulative 3.84 GPA.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">B.S., Finance & B.S., Economics (Double Major), Southern Utah University</h4>
-
-              <span>Jan 2016 - May 2019</span>
-
-              <p class="timeline-text">
-                Double major in Finance and Economics. Presidential Scholarship recipient (full tuition). Cumulative 3.85 GPA.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">Specializations</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">SQL</h5>
-                <data value="95">95%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Python</h5>
-                <data value="88">88%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 88%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Data Engineering & Pipelines</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Machine Learning</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Data Visualization (Tableau / Power BI)</h5>
-                <data value="92">92%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 92%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Cloud & DevOps (AWS / Docker / GitLab CI)</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
-
- <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="technical expertise">
-
-        <header>
-          <h2 class="h2 article-title">Experience</h2>
-        </header>
-
-        <section class="timeline" id="sql">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <img src="./assets/images/sql-database-generic.svg" width="25">
-            </div>
-
-            <h3 class="h3">SQL</h3>
-            <p class="timeline-text">
-              9 Years · Expert
-            </p>
-          </div>
-            <p class="timeline-text">
-              Expert-level SQL across Snowflake, Redshift, Oracle, Databricks, and SQL Server. Authored 15+ Snowflake stored procedures forming the backbone of a multi-tenant enterprise data delivery system. Deep proficiency in window functions, CTEs, recursive queries, and performance tuning. Experienced building ETL/ELT pipelines with automated QC gates, input profiling, and fill rate analysis at scale, processing up to 200,000 records per run against a 200M+ record global database.
-            </p>
-          </section>
-
-          <section class="timeline">
-
-            <div class="title-wrapper">
-              <div class="icon-box">
-                <img src="./assets/images/rstudio.svg" width="30">
-              </div>
-  
-              <h3 class="h3">R Programming</h3>
-              <p class="timeline-text">
-                8 Years · Advanced
-              </p>
-            </div>
-              <p class="timeline-text">
-                Advanced R practitioner with 8 years spanning statistical modeling, machine learning, and academic research. Skilled in data manipulation and visualization with dplyr, ggplot2, and tidyr. Experienced with predictive modeling using caret, randomForest, and xgboost, including clustering, classification, and A/B testing in production advising programs. Proficient in reproducible research with RMarkdown and interactive dashboards with Shiny.
-              </p>
-            </section>
-
-            <section class="timeline">
-
-              <div class="title-wrapper">
-                <div class="icon-box">
-                  <img src="./assets/images/python.svg" width="30">
-                </div>
-    
-                <h3 class="h3">Python</h3>
-                <p class="timeline-text">
-                  6 Years · Advanced
-                </p>
-              </div>
-                <p class="timeline-text">
-                  Advanced Python developer with 6 years across data engineering, machine learning, and application development. Core stack: Pandas, NumPy, Scikit-learn, Matplotlib, Plotly, and Streamlit. Built multi-tab Streamlit applications packaged as standalone executables for enterprise client delivery. Developed ML pipelines with MLflow tracking, Random Forests, SVMs, PCA, and clustering. Experienced packaging and deploying Python applications with PyInstaller, Docker, and AWS ECR.
-                </p>
-              </section>
-
-              <section class="timeline">
-
-                <div class="title-wrapper">
-                  <div class="icon-box">
-                    <img src="./assets/images/aws_icon_146074.png" width="30">
-                  </div>
-      
-                  <h3 class="h3">AWS</h3>
-                  <p class="timeline-text">
-                    3+ Years
-                  </p>
-                </div>
-                  <p class="timeline-text">
-                    Hands-on AWS experience across S3, ECR, Lambda, and CLI. Used S3 as the backing store for stage-to-prod pipeline promotion in enterprise data delivery workflows. Managed container images with ECR and automated deployments via CLI scripting. Experienced deploying Dockerized ML applications to AWS infrastructure and managing cloud-based batch processing environments. AWS Certified Cloud Practitioner (in progress).
-                  </p>
-                </section>
-
-                <section class="timeline">
-
-                  <div class="title-wrapper">
-                    <div class="icon-box">
-                      <img src="./assets/images/docker.png" width="30">
-                    </div>
-        
-                    <h3 class="h3">Docker</h3>
-                    <p class="timeline-text">
-                      3+ Years
-                    </p>
-                  </div>
-                    <p class="timeline-text">
-                      Experienced containerizing Python ML applications and data pipelines for consistent, reproducible deployments. Built and maintained Dockerfiles for production ML environments at Pluralsight, managing images through AWS ECR and integrating containers into GitLab CI/CD workflows. Proficient in Docker Compose for multi-service local development and staging environments.
-                    </p>
-                  </section>
-
-                  <section class="timeline">
-
-                    <div class="title-wrapper">
-                      <div class="icon-box">
-                        <img src="./assets/images/tableau-software.svg" width="30">
-                      </div>
-          
-                      <h3 class="h3">Tableau</h3>
-                      <p class="timeline-text">
-                        8 Years
-                      </p>
-                    </div>
-                      <p class="timeline-text">
-                        Expert-level Tableau practitioner who spearheaded company-wide adoption at 1-800 Contacts, building the technical framework, training 30+ analysts and stakeholders, and establishing content standards and release processes. Builds executive-level dashboards that drive decisions on cost savings, operational efficiency, and marketing strategy. Experienced in Tableau Server administration, data source governance, calculated fields, LOD expressions, and performance optimization.
-                      </p>
-                    </section>
-
-                    <section class="timeline">
-
-                      <div class="title-wrapper">
-                        <div class="icon-box">
-                          <img src="./assets/images/Power-BI-Logo-PNG_001.png" width="30">
-                        </div>
-            
-                        <h3 class="h3">Power BI</h3>
-                        <p class="timeline-text">
-                          4 Years
-                        </p>
-                      </div>
-                        <p class="timeline-text">
-                          Proficient in Power BI for enterprise reporting and analytics. Experienced connecting Power BI to diverse data sources including cloud data warehouses and relational databases. Skilled in DAX, data modeling, and designing interactive dashboards that communicate operational and business performance metrics to executive audiences.
-                        </p>
-                      </section>
-
-                      <section class="timeline">
-
-                        <div class="title-wrapper">
-                          <div class="icon-box">
-                            <img src="./assets/images/snowflake.svg" width="30">
-                          </div>
-              
-                          <h3 class="h3">Snowflake</h3>
-                          <p class="timeline-text">
-                            3+ Years
-                          </p>
-                        </div>
-                          <p class="timeline-text">
-                            Production Snowflake engineer with deep expertise in stored procedures, Snowpark, stages, and multi-tenant pipeline architecture. Rearchitected a client data study platform into a system of 15+ stored procedures with GitLab CI/CD, cutting per-study delivery time by 5-6 business days. Experienced in data loading, transformation, automated QC gates, and S3-backed stage-to-prod promotion for enterprise-scale B2B data products.
-                          </p>
-                        </section>
-
-                        <section class="timeline">
-
-                          <div class="title-wrapper">
-                            <div class="icon-box">
-                              <img src="./assets/images/4998052.png" width="30">
-                            </div>
-                
-                            <h3 class="h3">Databricks</h3>
-                            <p class="timeline-text">
-                              2+ Years
-                            </p>
-                          </div>
-                            <p class="timeline-text">
-                              Experienced in Databricks for unified analytics and ML workloads, recognized by colleagues as more proficient than most internal users during adoption at a prior organization. Skilled in data ingestion, transformation pipelines, and leveraging the platform's integrated ML capabilities including MLflow for experiment tracking and model management.
-                            </p>
-                          </section>
-
-                          <section class="timeline">
-
-                            <div class="title-wrapper">
-                              <div class="icon-box">
-                                <img src="./assets/images/kisspng-jira-technology-roadmap-computer-software-workflow-5b0a203b1b6d42.4383040015273902671124.png" width="30">
-                              </div>
-                  
-                              <h3 class="h3">Jira</h3>
-                              <p class="timeline-text">
-                                5 Years
-                              </p>
-                            </div>
-                              <p class="timeline-text">
-                                Built and stewarded a Jira intake system for managing the full client data pipeline lifecycle from initial request through ingestion, QC, and verified production delivery. Experienced configuring workflows, custom fields, and sprint boards to keep cross-functional teams aligned on complex, multi-stage data projects.
-                              </p>
-                            </section>
-
-                            <section class="timeline">
-
-                              <div class="title-wrapper">
-                                <div class="icon-box">
-                                  <img src="./assets/images/confluence.svg" width="30">
-                                </div>
-                    
-                                <h3 class="h3">Confluence</h3>
-                                <p class="timeline-text">
-                                  5 Years
-                                </p>
-                              </div>
-                                <p class="timeline-text">
-                                  Created and maintained a 1,000+ page Confluence knowledge base at 1-800 Contacts covering data processes, analytical frameworks, and team onboarding documentation. Strong advocate for documentation-first culture, ensuring complex data systems are thoroughly captured and accessible across teams. Experienced structuring spaces, templates, and permissions for cross-functional data and analytics organizations.
-                                </p>
-                              </section>
-
-                              <section class="timeline">
-
-                                <div class="title-wrapper">
-                                  <div class="icon-box">
-                                    <img src="./assets/images/Microsoft_365_(2022).svg.png" width="30">
-                                  </div>
-                      
-                                  <h3 class="h3">Microsoft 365</h3>
-                                  <p class="timeline-text">
-                                    8 Years
-                                  </p>
-                                </div>
-                                  <p class="timeline-text">
-                                    Expert-level Excel practitioner with advanced formulas, pivot tables, Power Query, and financial modeling. Experienced creating executive-ready PowerPoint presentations for C-suite stakeholders, translating complex data findings into clear, compelling narratives. Leverages the full Microsoft 365 suite for team collaboration, documentation, and delivering polished analytical deliverables.
-                                  </p>
-                                </section>
-
-          </ol>
-
-        </section>
-
-      </article>
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Data Science</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Analyses</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Authored Content</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Personal</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Data Science</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Analyses</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Authored Content</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Personal</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="personal">
-              <a href="./assets/Files/Brayden Ross Resume.pdf" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Resume.png" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Downloadable Resume</h3>
-
-                <p class="project-category">Personal</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data science">
-              <a href="./assets/Files/RMD-ML-Example.html" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/ML Framework.png" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">'Company X' ML Algorithm Framework</h3>
-
-                <p class="project-category">Data Science</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="authored content">
-              <a href="https://www.pluralsight.com/courses/certified-analytics-professional-analytics-problem-framing" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/CAP Image.jpg" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Certified Analytics Professional - Analytics Problem Framing</h3>
-
-                <p class="project-category">Authored Content</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="authored content">
-              <a href="https://www.pluralsight.com/blog/software-development/learn-r" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/R Guide.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">How to Learn R - The Ultimate Guide</h3>
-
-                <p class="project-category">Authored Content</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="authored content">
-              <a href="./assets/Files/Student Insights Report Fall 2020.pdf" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/SI Report.png" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Student Insights Report</h3>
-
-                <p class="project-category">Authored Content</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="authored content">
-              <a href="https://www.usu.edu/evp/analytics/remotelearning" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/RTLAS.png" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Remote Teaching & Learning Analytics Web Series</h3>
-
-                <p class="project-category">Authored Content</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="authored content">
-              <a href="./assets/Files/Journal Article.pdf" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/journal.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Increased Online Interaction in Higher Education</h3>
-
-                <p class="project-category">Authored Content</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="analyses">
-              <a href="./assets/Files/IDEA Comparison Whitepaper.pdf" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/IDEA Covid.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">College Course Evaluation Scores During COVID-19</h3>
-
-                <p class="project-category">Analyses</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data science">
-              <a href="./assets/Files/CompanyZ-Technical-Analysis.html" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/MD Screen.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">K-Means Clustering for A/B Testing Selection</h3>
-
-                <p class="project-category">Data Science</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="analyses">
-              <a href="./assets/Files/BCSSE Student Achievment Collaborative Report.pdf" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/BCSSE.png" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Predicting Student Success at Utah State University</h3>
-
-                <p class="project-category">Analyses</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data science">
-              <a href="https://www.kaggle.com/code/jakenmiller/ashrae-sandbox?scriptVersionId=24259541" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/header.jpeg" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">ASHRAE Energy Prediction Kaggle Competition</h3>
-
-                <p class="project-category">Data Science</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="data science">
-              <a href="https://www.kaggle.com/code/bdross97/killerkernel?scriptVersionId=9929978" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/PUBG Inlay.jpg" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">PUBG Placement Prediction Kaggle Competition</h3>
-
-                <p class="project-category">Data Science</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed/v1/place?q=place_id:ChIJ7THRiJQ9UocRyjFNSKC3U1s&key=AIzaSyDXv_6wZSDId65rn3djjL0aMT2OQNffz2c"
-              width="400" height="300" loading="lazy"></iframe>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-side reveal">
+          <p class="section-kicker">01 / About</p>
+          <h2 class="section-title" id="about-title">Analytics, BI, and data engineering, built to hold up in production.</h2>
+          <figure class="about-avatar">
+            <img src="./assets/images/brayden-avatar.webp" alt="Illustrated avatar of Brayden Ross" width="160" height="160" loading="lazy" decoding="async">
           </figure>
-        </section>
+        </div>
 
-        <section class="contact-form">
+        <div class="about-copy reveal">
+          <p>
+            I'm a Senior Data Analyst with 7+ years across analytics, BI, data engineering, and machine learning.
+            At the NFL, I standardize hundreds of millions of records from all 32 clubs and own the league's
+            data quality program across 2,500 tables.
+          </p>
+          <p>
+            I build production pipelines in Snowflake and AWS with Python, SQL stored procedures, dbt, and Git-based CI/CD.
+            That includes automated QC gates, entity resolution, and LLM-assisted matching that I validate against ground truth.
+            I also deliver executive reporting in Power BI and Tableau, have trained 30+ analysts, and recovered up to $250K
+            through data-driven optimization.
+          </p>
+          <p>
+            I hold a B.S. in Finance and a B.S. in Economics from Southern Utah University (Presidential Scholarship, full tuition, 3.85 GPA)
+            and I'm completing an M.S. in Data Analytics at Utah State University (3.84 GPA). I'm also a published Pluralsight author.
+          </p>
 
-          <h3 class="h3 form-title">Contact Form</h3>
+          <div class="logo-strip">
+            <h3 class="logo-strip-title">Where I've worked</h3>
+            <ul class="logo-list">
+              <li>
+                <a href="https://www.nfl.com" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/nfl.png" alt="" width="73" height="96" loading="lazy" decoding="async">
+                  <span class="logo-cap">National Football League</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.1800contacts.com" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/1800-contacts.png" alt="" width="117" height="75" loading="lazy" decoding="async">
+                  <span class="logo-cap">1-800 Contacts</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.pluralsight.com" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/pluralsight.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+                  <span class="logo-cap">Pluralsight</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.usu.edu/evp/analytics/" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/usu.png" alt="" width="154" height="96" loading="lazy" decoding="async">
+                  <span class="logo-cap">Utah State University</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.suu.edu/cti/" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/suu.png" alt="" width="81" height="96" loading="lazy" decoding="async">
+                  <span class="logo-cap">Southern Utah University</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://advisor.morganstanley.com/the-willhite-ross-group" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/morgan-stanley.png" alt="" width="141" height="96" loading="lazy" decoding="async">
+                  <span class="logo-cap">Morgan Stanley <small>(freelance)</small></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://marketdial.com" target="_blank" rel="noopener">
+                  <img src="./assets/images/logos/marketdial.svg" alt="" width="96" height="96" loading="lazy" decoding="async">
+                  <span class="logo-cap">MarketDial</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <form action="sendmail.php" method="POST" class="form" data-form>
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+    <!-- FEATURED WORK -->
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">02 / Featured work</p>
+          <h2 class="section-title" id="work-title">Selected projects</h2>
+          <p class="section-sub">The problem, what I built, and how it turned out.</p>
+        </header>
+
+        <ol class="case-list">
+          <li class="case reveal">
+            <p class="case-meta">National Football League</p>
+            <h3 class="case-title">League-wide data quality program</h3>
+            <dl class="case-body">
+              <div><dt>Problem</dt><dd>Hundreds of millions of records from 32 clubs had to meet one league standard, and issues had to be caught before they reached reporting.</dd></div>
+              <div><dt>Approach</dt><dd>Own data observability in Monte Carlo for freshness, volume, and schema changes, map schemas and lineage with dbt, and drive adoption through league-wide office hours and 1:1 training.</dd></div>
+              <div><dt>Result</dt><dd>All 32 clubs onboarded in a four-month rollout, with 2,500 tables now monitored.</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Tools">
+              <li>Monte Carlo</li><li>dbt</li><li>Redshift</li><li>Power BI</li>
+            </ul>
+          </li>
+
+          <li class="case reveal">
+            <p class="case-meta">Data engineering project</p>
+            <h3 class="case-title">Production Snowflake pipeline with CI/CD and QC gates</h3>
+            <dl class="case-body">
+              <div><dt>Problem</dt><dd>Matching up to 200K input records per run against a 200M+ record database needed to be fast, repeatable, and accurate.</dd></div>
+              <div><dt>Approach</dt><dd>Built 15+ SQL stored procedures in Snowflake with Git-based CI/CD, automated QC gates, entity resolution, and LLM-assisted matching validated against ground truth.</dd></div>
+              <div><dt>Result</dt><dd>Delivery time cut by 5 to 6 business days.</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Tools">
+              <li>Snowflake</li><li>SQL</li><li>Python</li><li>GitLab CI/CD</li><li>AWS S3</li>
+            </ul>
+          </li>
+
+          <li class="case reveal">
+            <p class="case-meta">Pluralsight</p>
+            <h3 class="case-title">Author Compensation optimization</h3>
+            <dl class="case-body">
+              <div><dt>Problem</dt><dd>Author Compensation was the company's largest internal cash outflow.</dd></div>
+              <div><dt>Approach</dt><dd>Owned the strategy and production workflow, aligning author offers to external skill market demand.</dd></div>
+              <div><dt>Result</dt><dd>Recovered up to $250K.</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Tools">
+              <li>Python</li><li>SQL</li><li>AWS</li><li>Docker</li>
+            </ul>
+          </li>
+
+          <li class="case reveal">
+            <p class="case-meta">1-800 Contacts</p>
+            <h3 class="case-title">Company-wide Tableau rollout</h3>
+            <dl class="case-body">
+              <div><dt>Problem</dt><dd>The company needed a consistent way to build, release, and maintain Tableau content.</dd></div>
+              <div><dt>Approach</dt><dd>Set up the technical framework, content standards, and release processes, and documented it all in a 1,000+ page Confluence knowledge base.</dd></div>
+              <div><dt>Result</dt><dd>30+ analysts and stakeholders trained, with executive dashboards on DTC sales, customer purchasing, and marketing performance.</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Tools">
+              <li>Tableau</li><li>SQL</li><li>Confluence</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">03 / Experience</p>
+          <h2 class="section-title" id="exp-title">Experience</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-when">
+              <span>Apr 2024 to Present</span>
+              <span class="tl-where">Remote</span>
             </div>
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-            <button class="form-btn" type="submit">
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-          </form>
+            <div class="tl-body">
+              <h3 class="tl-role">Senior Data Analyst, Club Data Services</h3>
+              <p class="tl-org">National Football League</p>
+              <ul class="tl-points">
+                <li>Ingest and standardize five core data feeds (fan, email, marketing, web, and food and beverage) from all 32 NFL clubs, totaling hundreds of millions of records in Redshift, and align every club to league data standards.</li>
+                <li>Own the league's data observability program in Monte Carlo across 2,500 tables, monitoring freshness, volume, and schema changes before issues reach reporting.</li>
+                <li>Led a four-month rollout onboarding all 32 clubs to the platform, driving adoption through league-wide office hours and 1:1 training.</li>
+                <li>Maintain league-wide Power BI reporting used by league staff, executives, and club teams.</li>
+                <li>Manage the annual Monte Carlo vendor contract, and use dbt to map schemas and lineage across club sources.</li>
+              </ul>
+            </div>
+          </li>
 
-        </section>
+          <li class="tl-item reveal">
+            <div class="tl-when"><span>Jan 2023 to Mar 2024</span></div>
+            <div class="tl-body">
+              <h3 class="tl-role">Senior Data Analyst</h3>
+              <p class="tl-org">1-800 Contacts</p>
+              <ul class="tl-points">
+                <li>Led company-wide Tableau adoption, building the technical framework, content standards, and release processes, and trained 30+ analysts and stakeholders.</li>
+                <li>Built executive dashboards on DTC sales, customer purchasing, and marketing performance that drove decisions on cost savings, efficiency, and marketing strategy.</li>
+                <li>Proposed and led a company-wide data science strategy, presented to C-level executives.</li>
+                <li>Built a 1,000+ page Confluence knowledge base.</li>
+              </ul>
+            </div>
+          </li>
 
-      </article>
+          <li class="tl-item reveal">
+            <div class="tl-when"><span>Jun 2021 to Dec 2022</span></div>
+            <div class="tl-body">
+              <h3 class="tl-role">Senior Data Analyst</h3>
+              <p class="tl-org">Pluralsight</p>
+              <ul class="tl-points">
+                <li>Owned strategy and the production workflow for Author Compensation, the company's largest internal cash outflow, recovering up to $250K by aligning offers to external skill market demand.</li>
+                <li>Built and maintained production ML models on AWS and Docker, and managed a large GitHub codebase through releases and debugging.</li>
+              </ul>
+            </div>
+          </li>
 
-    </div>
+          <li class="tl-item reveal">
+            <div class="tl-when"><span>May 2022 to Sep 2023</span></div>
+            <div class="tl-body">
+              <h3 class="tl-role">Video Content Author</h3>
+              <p class="tl-org">Pluralsight</p>
+              <ul class="tl-points">
+                <li>Published courses including "Certified Analytics Professional: Analytics Problem Framing," and wrote "How to Learn R: The Ultimate Guide."</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-when"><span>Jan 2020 to Jun 2021</span></div>
+            <div class="tl-body">
+              <h3 class="tl-role">Data Scientist</h3>
+              <p class="tl-org">Utah State University</p>
+              <ul class="tl-points">
+                <li>Led analytics for the Center for Student Analytics, using clustering, classification, and A/B testing to improve advising programs, and presented results to the Office of the Provost.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-when"><span>Aug 2018 to Jan 2020</span></div>
+            <div class="tl-body">
+              <h3 class="tl-role">Data Analyst</h3>
+              <p class="tl-org">Southern Utah University</p>
+              <ul class="tl-points">
+                <li>Built predictive models for student retention risk using learning management system data.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="edu reveal">
+          <h3 class="edu-title">Education</h3>
+          <ul class="edu-list">
+            <li>
+              <p class="edu-degree">M.S., Data Analytics <span class="pill">In progress</span></p>
+              <p class="edu-school">Utah State University</p>
+              <p class="edu-note">3.84 GPA</p>
+            </li>
+            <li>
+              <p class="edu-degree">B.S., Finance and B.S., Economics</p>
+              <p class="edu-school">Southern Utah University</p>
+              <p class="edu-note">Presidential Scholarship (full tuition), 3.85 GPA</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">04 / Skills</p>
+          <h2 class="section-title" id="skills-title">Tools I use</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-card-wide reveal">
+            <h3 class="skill-title">Languages</h3>
+            <ul class="lang-list">
+              <li>
+                <div class="lang-head"><span class="lang-name">SQL</span><span class="lang-years">Expert, 9 years</span></div>
+                <p class="lang-detail">Snowflake stored procedures, Redshift, Oracle, Databricks</p>
+              </li>
+              <li>
+                <div class="lang-head"><span class="lang-name">Python</span><span class="lang-years">6 years</span></div>
+                <p class="lang-detail">pandas, scikit-learn, Snowpark, Streamlit</p>
+              </li>
+              <li>
+                <div class="lang-head"><span class="lang-name">R</span><span class="lang-years">8 years</span></div>
+                <p class="lang-detail">tidyverse, ggplot2, caret</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-title">Data platforms</h3>
+            <p class="skill-text">Production pipelines in Snowflake, plus schema mapping and lineage in dbt.</p>
+            <ul class="tags"><li>Snowflake</li><li>Redshift</li><li>Databricks</li><li>Oracle</li><li>dbt</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-title">Data quality</h3>
+            <p class="skill-text">League-wide observability across 2,500 tables, and QC gates built into the pipelines themselves.</p>
+            <ul class="tags"><li>Monte Carlo</li><li>Profiling</li><li>Validation</li><li>Automated QC gates</li><li>Lineage</li><li>Reconciliation</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-title">Cloud and DevOps</h3>
+            <p class="skill-text">Production ML models on AWS and Docker, and Git-based CI/CD for pipeline releases.</p>
+            <ul class="tags"><li>AWS S3</li><li>AWS Lambda</li><li>AWS ECR</li><li>AWS CLI</li><li>Docker</li><li>GitLab CI/CD</li><li>GitHub</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-title">BI and reporting</h3>
+            <p class="skill-text">Executive reporting in Power BI and Tableau, including a company-wide Tableau rollout.</p>
+            <ul class="tags"><li>Power BI</li><li>Tableau</li><li>Streamlit</li><li>Plotly</li><li>Excel</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-title">ML and AI</h3>
+            <p class="skill-text">Models in production, and LLM-assisted matching measured for accuracy against ground truth.</p>
+            <ul class="tags"><li>Classification</li><li>Clustering</li><li>Random Forests</li><li>SVMs</li><li>PCA</li><li>MLflow</li><li>LLM-assisted matching</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-title">Collaboration</h3>
+            <p class="skill-text">Documentation people actually use, including a 1,000+ page Confluence knowledge base.</p>
+            <ul class="tags"><li>Jira</li><li>Confluence</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MORE WORK -->
+    <section class="section" id="more-work" aria-labelledby="more-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">05 / More work</p>
+          <h2 class="section-title" id="more-title">Writing, research, and side projects</h2>
+        </header>
+
+        <ul class="work-grid">
+          <li class="work-card reveal">
+            <a href="https://www.pluralsight.com/courses/certified-analytics-professional-analytics-problem-framing" target="_blank" rel="noopener">
+              <img src="./assets/images/work/cap-course.webp" alt="" width="601" height="450" loading="lazy" decoding="async">
+              <span class="work-cat">Pluralsight course</span>
+              <span class="work-title">Certified Analytics Professional: Analytics Problem Framing</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="https://www.pluralsight.com/blog/software-development/learn-r" target="_blank" rel="noopener">
+              <img src="./assets/images/work/r-guide.webp" alt="" width="616" height="450" loading="lazy" decoding="async">
+              <span class="work-cat">Article</span>
+              <span class="work-title">How to Learn R: The Ultimate Guide</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="./assets/Files/Student%20Insights%20Report%20Fall%202020.pdf" target="_blank" rel="noopener">
+              <img src="./assets/images/work/student-insights.webp" alt="" width="617" height="453" loading="lazy" decoding="async">
+              <span class="work-cat">Report (PDF)</span>
+              <span class="work-title">Student Insights Report</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="https://www.usu.edu/evp/analytics/remotelearning" target="_blank" rel="noopener">
+              <img src="./assets/images/work/remote-teaching.webp" alt="" width="609" height="450" loading="lazy" decoding="async">
+              <span class="work-cat">Web series</span>
+              <span class="work-title">Remote Teaching and Learning Analytics</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="./assets/Files/Journal%20Article.pdf" target="_blank" rel="noopener">
+              <img src="./assets/images/work/journal-article.webp" alt="" width="600" height="451" loading="lazy" decoding="async">
+              <span class="work-cat">Journal article (PDF)</span>
+              <span class="work-title">Increased Online Interaction in Higher Education</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="./assets/Files/IDEA%20Comparison%20Whitepaper.pdf" target="_blank" rel="noopener">
+              <img src="./assets/images/work/idea-covid.webp" alt="" width="600" height="456" loading="lazy" decoding="async">
+              <span class="work-cat">Whitepaper (PDF)</span>
+              <span class="work-title">College Course Evaluation Scores During COVID-19</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="./assets/Files/CompanyZ-Technical-Analysis.html" target="_blank" rel="noopener">
+              <img src="./assets/images/work/kmeans-ab.webp" alt="" width="607" height="451" loading="lazy" decoding="async">
+              <span class="work-cat">Data science</span>
+              <span class="work-title">K-Means Clustering for A/B Test Selection</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="./assets/Files/BCSSE%20Student%20Achievment%20Collaborative%20Report.pdf" target="_blank" rel="noopener">
+              <img src="./assets/images/work/bcsse.webp" alt="" width="605" height="449" loading="lazy" decoding="async">
+              <span class="work-cat">Analysis (PDF)</span>
+              <span class="work-title">Predicting Student Success at Utah State University</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="./assets/Files/RMD-ML-Example.html" target="_blank" rel="noopener">
+              <img src="./assets/images/work/ml-framework.webp" alt="" width="605" height="451" loading="lazy" decoding="async">
+              <span class="work-cat">Data science</span>
+              <span class="work-title">"Company X" ML Algorithm Framework</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="https://www.kaggle.com/code/jakenmiller/ashrae-sandbox?scriptVersionId=24259541" target="_blank" rel="noopener">
+              <img src="./assets/images/work/ashrae.webp" alt="" width="606" height="452" loading="lazy" decoding="async">
+              <span class="work-cat">Kaggle competition</span>
+              <span class="work-title">ASHRAE Energy Prediction</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+          <li class="work-card reveal">
+            <a href="https://www.kaggle.com/code/bdross97/killerkernel?scriptVersionId=9929978" target="_blank" rel="noopener">
+              <img src="./assets/images/work/pubg.webp" alt="" width="608" height="450" loading="lazy" decoding="async">
+              <span class="work-cat">Kaggle competition</span>
+              <span class="work-title">PUBG Placement Prediction</span>
+              <svg class="icon work-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section-alt" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">06 / Testimonials</p>
+          <h2 class="section-title" id="testimonials-title">What colleagues say</h2>
+        </header>
+
+        <ul class="quote-grid">
+          <li class="quote-card reveal">
+            <figure>
+              <svg class="icon quote-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+              <blockquote class="quote-text" id="q1" data-quote>
+                <p>I highly recommend Brayden Ross for any role requiring a skilled data analyst. With an impressive command of R, Tableau, and SQL, he possesses a versatile toolkit for tackling complex data analysis challenges. Beyond his technical proficiency, what sets him apart from others is his exceptional interpersonal skills. He is easy to work with and helps to foster a collaborative and supportive work environment. Additionally, his resourcefulness and ability to provide deep insights on projects has consistently led to innovative solutions and meaningful advancements. His unique blend of technical expertise and soft skills make him a valuable asset to any team.</p>
+              </blockquote>
+              <button class="quote-more" type="button" aria-expanded="false" aria-controls="q1" data-quote-toggle hidden>Read more</button>
+              <figcaption class="quote-who">
+                <img src="./assets/images/valerie-assogna.webp" alt="Avatar of Valerie Assogna" width="48" height="48" loading="lazy" decoding="async">
+                <cite>Valerie Assogna</cite>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="quote-card reveal">
+            <figure>
+              <svg class="icon quote-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+              <blockquote class="quote-text" id="q2" data-quote>
+                <p>Brayden is an outstanding analyst, colleague, and individual. His expertise in analytics and data science significantly contributed to our team's success, particularly through his proficiency in developing sophisticated machine learning models and creating impactful data visualizations. Brayden is not only methodical and organized, always ensuring his work is thoroughly documented and communicated, but he is also remarkably dependable, consistently going above and beyond, especially under tight deadlines.</p>
+                <p>Additionally, Brayden's ability to quickly pick up new technologies and lead initiatives, such as automating processes using our team's evolving tech stack, is exceptional. His dedication and quick learning capabilities are matched by his skill in effectively presenting complex information to both peers and senior management. Overall, his hard work, versatility, and collaborative spirit makes him a great leader and team member.</p>
+              </blockquote>
+              <button class="quote-more" type="button" aria-expanded="false" aria-controls="q2" data-quote-toggle hidden>Read more</button>
+              <figcaption class="quote-who">
+                <img src="./assets/images/brad-george.webp" alt="Avatar of Brad George" width="48" height="48" loading="lazy" decoding="async">
+                <cite>Brad George</cite>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li class="quote-card reveal">
+            <figure>
+              <svg class="icon quote-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+              <blockquote class="quote-text" id="q3" data-quote>
+                <p>I just want to give a big thumbs up to anyone that is thinking of hiring Brayden. When I worked with him I was continually amazed at his energy and commitment to delivering great products. We were new to both Tableau and Databricks in our organization and Brayden was more proficient on these platforms than most of our internal users.</p>
+                <p>I could go on for a while about Brayden, but a few of his qualities that jump out are that he is incredibly proficient and producing documentation and cares greatly about implementing good standards and processes. He is skilled across the entire data analysis process from data ingestion, cleansing and transforming all the way to presentation and ML processes. When it comes to data he can be trusted.</p>
+              </blockquote>
+              <button class="quote-more" type="button" aria-expanded="false" aria-controls="q3" data-quote-toggle hidden>Read more</button>
+              <figcaption class="quote-who">
+                <img src="./assets/images/john-williams.webp" alt="Avatar of John Williams" width="48" height="48" loading="lazy" decoding="async">
+                <cite>John Williams</cite>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">07 / Contact</p>
+            <h2 class="section-title" id="contact-title">Let's talk.</h2>
+            <p class="contact-lede">
+              I'm open to remote Senior Data Analyst, Analytics Engineer, and Senior BI Analyst roles.
+              Email is the fastest way to reach me.
+            </p>
+            <div class="contact-cta">
+              <a class="btn btn-primary" href="mailto:brayden.d.ross@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                Email me
+              </a>
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/bdross97" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                Connect on LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <ul class="contact-list">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span class="cl-label">Email</span>
+              <a href="mailto:brayden.d.ross@gmail.com">brayden.d.ross@gmail.com</a>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              <span class="cl-label">Phone</span>
+              <a href="tel:+18019891260">(801) 989-1260</a>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span class="cl-label">Location</span>
+              <span>Salt Lake City, Utah (Remote)</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span class="cl-label">GitHub</span>
+              <a href="https://github.com/bdross97" target="_blank" rel="noopener">github.com/bdross97</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
   </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Brayden Ross</p>
+      <ul class="footer-social">
+        <li><a href="https://www.linkedin.com/in/bdross97" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="https://github.com/bdross97" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a href="mailto:brayden.d.ross@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
 
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <script src="./assets/js/script.js" defer></script>
 </body>
 
 </html>
